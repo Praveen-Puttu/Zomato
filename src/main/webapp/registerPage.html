@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Page</title>
+
+<style>
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+	background: #f2f2f2;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+}
+
+.container {
+	width: 350px;
+	background: white;
+	padding: 25px;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+.input-group {
+	margin-bottom: 15px;
+}
+
+label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: bold;
+}
+
+input {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+}
+
+.gender {
+	display: flex;
+	gap: 15px;
+	margin-top: 5px;
+}
+
+.gender label {
+	font-weight: normal;
+}
+
+button {
+	width: 100%;
+	padding: 10px;
+	background: #e23744;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #c81f35;
+}
+
+p {
+	text-align: center;
+	margin-top: 15px;
+}
+
+a {
+	text-decoration: none;
+	color: #e23744;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+</style>
+
+</head>
+<body>
+
+	<div class="container">
+
+		<h2>Registration</h2>
+
+		<form action="register" method="post">
+
+			<div class="input-group">
+				<label>Full Name</label>
+				<input type="text" placeholder="Enter your name" required>
+			</div>
+
+			<div class="input-group">
+				<label>Email</label>
+				<input type="email" placeholder="Enter your email" required>
+			</div>
+
+			<div class="input-group">
+				<label>Phone Number</label> <input type="tel"
+					placeholder="Enter your phone number" required>
+			</div>
+
+			<div class="input-group">
+				<label>Password</label> <input type="password"
+					placeholder="Enter password" required>
+			</div>
+
+			<div class="input-group">
+				<label>Confirm Password</label> <input type="password"
+					placeholder="Confirm password" required>
+			</div>
+
+			<button type="submit" value="Add User">Register</button>
+
+		</form>
+
+		<p>
+			Already have an account? <a href="loginPage.html">Login</a>
+		</p>
+
+	</div>
+
+</body>
+</html>
