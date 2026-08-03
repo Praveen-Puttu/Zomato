@@ -25,7 +25,7 @@ public class UserDAOImp implements UserDAO
 	}
 	@Override
 	public int insertUser(User user) {
-		final String INSERT_QUERRY="INSERT INTO user(User_Name,Password,Email,Address,Role) VALUES(?,?,?,?,?)";
+		final String INSERT_QUERRY="INSERT INTO user(User_Name,Password,Email,Address) VALUES(?,?,?,?)";
 		try
 		{
 			pstmt=con.prepareStatement(INSERT_QUERRY);
@@ -33,13 +33,10 @@ public class UserDAOImp implements UserDAO
 			pstmt.setString(2, user.getPassword());
 			pstmt.setString(3, user.getEmail());
 			pstmt.setString(4, user.getAddress());
-			pstmt.setString(5, user.getRole());
+		
 
 			x=pstmt.executeUpdate();
 			System.out.println(x+" Row Inserted");			
-		}
-		catch (SQLIntegrityConstraintViolationException e1) {
-			System.out.println("The value Entered Is already Taken Please enter a New Value");			
 		}
 		catch (SQLException e)
 		{
@@ -53,7 +50,7 @@ public class UserDAOImp implements UserDAO
 	public int updateUserByID(User user) {	
 
 
-		final String UPDATE_QUERY="UPDATE user set username=?,password=?,email=?,address=?,role=? where user_id=?";
+		final String UPDATE_QUERY="UPDATE user set username=?,password=?,email=?,address=?, where user_id=?";
 
 		try
 		{
@@ -62,8 +59,7 @@ public class UserDAOImp implements UserDAO
 			pstmt.setString(2, user.getPassword());
 			pstmt.setString(3, user.getEmail());
 			pstmt.setString(4, user.getAddress());
-			pstmt.setString(5, user.getRole());
-			pstmt.setInt(6, user.getUser_Id());
+			pstmt.setInt(5, user.getUser_Id());
 
 			int x=pstmt.executeUpdate();	
 			System.out.println(x + " Rows Updated");

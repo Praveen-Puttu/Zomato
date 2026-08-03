@@ -29,6 +29,15 @@ public class User
 		this.Address = address;
 		this.Role = role;
 	}
+	
+
+	public User(String user_Name, String password, String email, String address) {
+		super();
+		User_Name = user_Name;
+		Password = password;
+		Email = email;
+		Address = address;
+	}
 
 	public User() {
 		super();
